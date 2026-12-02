@@ -32,3 +32,5 @@ O notebook `notebooks/01_analise_qualidade_ar_final.ipynb` preserva as saídas o
 - `relatorio/`: relatório técnico em PDF.
 - `app.py`: MVP independente.
 
+## Uso de IA
+ChatGPT auxiliou na elaboração e revisão do código, documentação e apresentação dos resultados. A declaração detalhada está no relatório. Os resultados devem ser conferidos pelos responsáveis pela entrega.
