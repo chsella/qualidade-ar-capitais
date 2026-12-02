@@ -1,0 +1,11 @@
+dh_medicao,id_estacao,no_municipio,iqar_estacao,classe_iqar,classe_prevista,diferenca_gravidade
+2025-10-28 10:00:00,136573,São Luís,297.676,Péssima,Boa,4
+2025-10-28 11:00:00,136573,São Luís,295.351,Péssima,Boa,4
+2025-10-27 10:00:00,136573,São Luís,285.052,Péssima,Boa,4
+2025-10-27 11:00:00,136573,São Luís,283.391,Péssima,Boa,4
+2025-10-27 09:00:00,136573,São Luís,282.726,Péssima,Boa,4
+2025-10-28 03:00:00,136573,São Luís,281.73,Péssima,Boa,4
+2025-10-27 08:00:00,136573,São Luís,279.736,Péssima,Boa,4
+2025-10-28 02:00:00,136573,São Luís,278.74,Péssima,Boa,4
+2025-10-27 07:00:00,136573,São Luís,277.411,Péssima,Boa,4
+2025-10-28 01:00:00,136573,São Luís,276.082,Péssima,Boa,4

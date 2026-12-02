@@ -1,0 +1,2 @@
+Modelo,Registros_teste,Acuracia,F1_macro,F1_ponderado,Meta_atingida
+Random Forest,80859,0.9147404741587207,0.32167804205255324,0.9172912721937715,False
